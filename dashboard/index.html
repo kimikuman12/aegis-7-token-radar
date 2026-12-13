@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AEGIS-7 — Token Launch Radar</title><link rel="stylesheet" href="app.css"></head>
+<body><header><div class="logo">◉ AEGIS-7</div><div class="tag">SEVEN-MODE TOKEN LAUNCH RADAR · 197 PRE-TOKEN PROTOCOLS · 112 SIGNALS · 100 READINESS LEVELS</div>
+<div class="hud" id="hud"></div></header>
+<nav id="modes"></nav>
+<section class="controls"><input id="q" placeholder="Search protocol, category, chain…">
+<select id="cat"></select><select id="tier"><option value="">All tiers</option><option>S</option><option>A</option><option>B</option><option>C</option><option>D</option></select>
+<select id="sort"><option value="implied_value_usd">Implied FDV</option><option value="sniper">Sniper score</option><option value="readiness">Readiness level</option><option value="ev_base_usd">Farm EV</option><option value="tvl_usd">TVL</option><option value="risk">Lowest risk</option></select>
+<label><input type="checkbox" id="watch"> Watchlist only</label><span id="count"></span></section>
+<main><section id="panel"></section><aside id="detail"></aside></main>
+<footer id="foot"></footer>
+<script src="../data.js"></script><script src="app.js"></script></body></html>
